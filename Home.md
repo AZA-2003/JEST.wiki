@@ -1,0 +1,1 @@
+The Jplace Evaluation and Scoring Tool (JEST) is a Python3-based tool for evaluating and summarizing placement results (saved in a JSON-format known as a jplace file) allowing for post-placement analysis.
